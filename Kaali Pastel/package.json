@@ -1,0 +1,23 @@
+{
+  "name": "kaali-pastel",
+  "displayName": "Kaali: Pastel",
+  "description": "A Developers Dream, inspired by Red-solitude's syntax highlighting palette but with a pitch black background",
+  "version": "1.1.6",
+  "icon": "images/icon.png",
+  "publisher": "MeherAli",
+  "engines": { "vscode": "^1.80.0" },
+  "categories": ["Themes"],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Kaali: Pastel",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Kaali-Pastel.json"
+      }
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/meheral1/Kaali-Theme-by-Meher-Ali-Github-meheral1-.git"
+  }
+}
