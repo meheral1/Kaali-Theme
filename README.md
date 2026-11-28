@@ -13,12 +13,14 @@ Designed primarily for **C and C++ development on Visual Studio Code for Windows
 A more saturated and vivid take on the original color palette, designed for developers who prefer bold, contrasting syntax colors.
 
 <img width="1357" height="720" alt="image" src="https://github.com/user-attachments/assets/eade38ce-8113-4a2f-92aa-1e832f64b326" />
+<img width="1357" height="720" alt="image" src="https://github.com/user-attachments/assets/d19593fb-7267-4fa6-ad18-2373f099aaf4" />
 
 ### Kaali Pastel
 
 A softer variation with pastel-inspired colors while retaining the same pitch-black background and dark aesthetic.
 
 <img width="1357" height="720" alt="image" src="https://github.com/user-attachments/assets/a6fc43bd-36f7-4877-aa92-03055c5db111" />
+<img width="1357" height="720" alt="image" src="https://github.com/user-attachments/assets/857908d2-544a-41a5-b8bc-74d227d99b15" />
 
 ## Features
 
