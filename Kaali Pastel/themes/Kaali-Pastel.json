@@ -295,7 +295,13 @@
         "foreground": "#FFFFFF",
         "background": "#8F2020"
       }
-    }
+    },
+    {
+      "scope": "constant.other.placeholder.c",
+        "settings": {
+            "foreground": "#E15965"
+      }
+    } 
   ],
   "semanticTokenColors": {
     "function": "#43A4F4",

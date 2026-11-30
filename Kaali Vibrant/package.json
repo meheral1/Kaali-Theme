@@ -2,9 +2,13 @@
   "name": "kaali-vibrant",
   "displayName": "Kaali: Vibrant",
   "description": "A Developers Dream, inspired by Red-solitude's syntax highlighting palette but with a pitch black background and vibrant syntax",
-  "version": "1.1.6",
+  "version": "1.1.7",
   "icon": "images/icon.png",
   "publisher": "MeherAli",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/meheral1/kaali-Theme.git"
+  },
   "engines": {
     "vscode": "^1.80.0"
   },
@@ -17,6 +21,7 @@
         "label": "Kaali: Vibrant",
         "uiTheme": "vs-dark",
         "path": "./themes/Kaali-Vibrant.json"
+        
       }
     ]
   }
