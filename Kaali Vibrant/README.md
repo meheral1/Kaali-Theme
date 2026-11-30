@@ -6,9 +6,7 @@ Inspired by Red Solitude, Kaali Vibrant offers a focused coding environment with
 
 ## Preview
 
-![1795883212435](image/README/1795883212435.png)
-
-<!-- Add screenshots here -->
+![Syntax Screenshot](https://raw.githubusercontent.com/meheral1/Kaali-Theme/main/Kaali%20Vibrant/image/README/1795883212435.png)
 
 ## Installation
 

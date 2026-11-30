@@ -6,9 +6,8 @@ Inspired by Red Solitude, Kaali Pastel offers a minimal coding environment with 
 
 ## Preview
 
-![1795883238240](image/README/1795883238240.png)
+![Syntax Screenshot](https://raw.githubusercontent.com/meheral1/Kaali-Theme/main/Kaali%20Pastel/image/README/1795883238240.png)
 
-<!-- Add screenshots here -->
 
 ## Installation
 
