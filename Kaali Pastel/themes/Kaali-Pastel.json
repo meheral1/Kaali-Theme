@@ -301,7 +301,100 @@
         "settings": {
             "foreground": "#E15965"
       }
-    } 
+    },
+    {
+      "name": "HTML - Tags",
+      "scope": [
+        "entity.name.tag.html",
+        "entity.name.tag.block.html",
+        "entity.name.tag.inline.html",
+        "entity.name.tag.other.html"
+      ],
+      "settings": {
+        "foreground": "#55df6e"
+      }
+    },
+    {
+      "name": "HTML - Attributes",
+      "scope": [
+        "entity.other.attribute-name.html",
+        "entity.other.attribute-name.id.html",
+        "entity.other.attribute-name.class.html"
+      ],
+      "settings": {
+        "foreground": "#e75f6a"
+      }
+    },
+    {
+      "name": "HTML - Attribute values",
+      "scope": [
+        "string.quoted.double.html",
+        "string.quoted.single.html",
+        "string.unquoted.html"
+      ],
+      "settings": {
+        "foreground": "#6694e9"
+      }
+    },
+    {
+      "name": "HTML - Tag punctuation",
+      "scope": [
+        "punctuation.definition.tag.html",
+        "punctuation.definition.tag.begin.html",
+        "punctuation.definition.tag.end.html",
+        "punctuation.separator.key-value.html"
+      ],
+      "settings": {
+        "foreground": "#ABB2BF"
+      }
+    },
+    {
+      "name": "HTML - Doctype and declarations",
+      "scope": [
+        "meta.tag.sgml.html",
+        "entity.name.tag.doctype.html",
+        "string.quoted.doctype-family.html",
+        "string.quoted.doctype-system.html"
+      ],
+      "settings": {
+        "foreground": "#CF82E8"
+      }
+    },
+    {
+      "name": "HTML - Character entities",
+      "scope": [
+        "constant.character.entity.html",
+        "punctuation.definition.entity.html"
+      ],
+      "settings": {
+        "foreground": "#e79a52"
+      }
+    },
+    {
+      "name": "HTML - Embedded script and style tag names",
+      "scope": [
+        "entity.name.tag.script.html",
+        "entity.name.tag.style.html"
+      ],
+      "settings": {
+        "foreground": "#eee68a"
+      }
+    },
+    {
+      "name": "CSS - Selectors",
+      "scope": [
+        "entity.name.tag.css",
+        "entity.other.attribute-name.class.css",
+        "entity.other.attribute-name.id.css",
+        "entity.name.tag.class.css",
+        "entity.name.tag.id.css",
+        "entity.other.attribute-name.pseudo-class.css",
+        "entity.other.attribute-name.pseudo-element.css"
+      ],
+      "settings": {
+        "foreground": "#E15965"
+      }
+    }
   ],
   "semanticTokenColors": {
     "function": "#43A4F4",
