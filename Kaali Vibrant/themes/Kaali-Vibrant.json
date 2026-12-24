@@ -311,7 +311,7 @@
         "entity.name.tag.other.html"
       ],
       "settings": {
-        "foreground": "#3fe65d"
+        "foreground": "#54b866"
       }
     },
     {
@@ -322,7 +322,7 @@
         "entity.other.attribute-name.class.html"
       ],
       "settings": {
-        "foreground": "#e75561"
+        "foreground": "#e44855"
       }
     },
     {
@@ -333,7 +333,7 @@
         "string.unquoted.html"
       ],
       "settings": {
-        "foreground": "#558aec"
+        "foreground": "#4882ee"
       }
     },
     {
